@@ -6,8 +6,8 @@ module.exports = function (api) {
         // presets: ['module:@react-native/babel-preset'],
 
         // or for Expo
-        // presets: ['babel-preset-expo'],
-        presets: ["@babel/preset-flow"],
+        presets: ['babel-preset-expo'],
+        // presets: ["@babel/preset-flow"],
 
         // other config
         plugins: [
