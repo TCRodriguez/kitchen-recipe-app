@@ -7,6 +7,7 @@ module.exports = function (api) {
 
         // or for Expo
         // presets: ['babel-preset-expo'],
+        presets: ["@babel/preset-flow"],
 
         // other config
         plugins: [

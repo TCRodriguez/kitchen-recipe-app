@@ -19,6 +19,7 @@
     "react-native-unistyles": "3.0.17"
   },
   "devDependencies": {
+    "@babel/preset-flow": "^7.27.1",
     "@types/react": "~19.1.0",
     "typescript": "~5.9.2"
   },
