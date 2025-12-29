@@ -12,6 +12,15 @@ module.exports = function (api) {
         // other config
         plugins: [
             // other plugins
+            [
+                'module-resolver',
+                {
+                    extensions: ['.js', '.jsx', '.ts', '.tsx', '.json'],
+                    alias: {
+                        '@/screens': './src/ui/screens'
+                    }
+                }
+            ],
             ['react-native-unistyles/plugin', {
                 // pass root folder of your application
                 // all files under this folder will be processed by the Babel plugin
